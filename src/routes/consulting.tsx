@@ -19,7 +19,7 @@ function Page() {
   return (
     <>
       <PageHero eyebrow="Consulting" title="Tech & health advisory for the DRC." intro="Advisory services in technology and health for organizations working across the DRC." />
-      <section className="page-shell grid gap-6 py-20 md:grid-cols-2">
+      <section className="page-shell section-space grid gap-6 md:grid-cols-2">
         <Placeholder title="Technology" text="Digital strategy, systems and tools adapted to local realities." />
         <Placeholder title="Health" text="Advisory support for health programs, data and delivery." />
         <Placeholder title="How we work" text="Our approach to engagements, from discovery to delivery." />

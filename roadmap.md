@@ -1,0 +1,2 @@
+- [x] Tighten section spacing across the site.
+- [x] Verify the expandable phone menu and desktop navigation.

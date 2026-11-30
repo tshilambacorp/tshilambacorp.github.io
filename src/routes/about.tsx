@@ -66,7 +66,7 @@ function Page() {
         intro="A mother-daughter project rooted in the DRC, working for systemic change and the development of Congo."
       />
 
-      <section className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
+      <section className="page-shell section-space grid gap-6 md:gap-10 md:grid-cols-[1fr_2fr]">
         <p className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">
           Background
         </p>
@@ -80,7 +80,7 @@ function Page() {
       </section>
 
       <section className="bg-forest text-forest-foreground">
-        <div className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
+        <div className="page-shell section-space grid gap-6 md:gap-10 md:grid-cols-[1fr_2fr]">
           <p className="text-sm font-semibold uppercase tracking-widest text-gold">
             Mission
           </p>
@@ -90,9 +90,9 @@ function Page() {
         </div>
       </section>
 
-      <section className="page-shell py-24">
+      <section className="page-shell section-space">
         <h2 className="text-4xl font-bold text-primary">Team</h2>
-        <div className="mt-12 grid gap-8 md:grid-cols-2">
+        <div className="mt-8 grid gap-8 md:grid-cols-2">
           {founders.map((person) => (
             <article
               key={person.name}
@@ -124,9 +124,9 @@ function Page() {
       </section>
 
       <section className="bg-secondary">
-        <div className="page-shell py-24">
+        <div className="page-shell section-space">
           <h2 className="text-4xl font-bold text-primary">Advisors</h2>
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2">
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
             {advisors.map((advisor) => (
               <li
                 key={advisor.name}

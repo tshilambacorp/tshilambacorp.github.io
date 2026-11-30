@@ -19,7 +19,7 @@ function Page() {
   return (
     <>
       <PageHero eyebrow="Clean Energy Initiative" title="Power for communities, built with communities." intro="Our community-based renewable energy initiative bringing sustainable power and local enterprise to underserved DRC communities." />
-      <section className="page-shell grid gap-6 py-20 md:grid-cols-2">
+      <section className="page-shell section-space grid gap-6 md:grid-cols-2">
         <Placeholder title="The model" text="How our community-based renewable energy model works." />
         <Placeholder title="Local enterprise" text="The businesses and jobs that sustainable power makes possible." />
         <Placeholder title="Pilot communities" text="Where the initiative is starting and why." />

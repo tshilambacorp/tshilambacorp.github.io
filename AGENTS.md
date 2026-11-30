@@ -31,3 +31,4 @@ use the editor.
 
 - Shared header/footer/page-hero live in src/components/site-chrome.tsx, rendered from __root.tsx — one place for site chrome.
 - Page copy and people data live in src/content/*.ts, not inline in route files, so text and profile links can be edited without touching markup.
+- Use the shared section-space utility for content sections so vertical spacing stays consistent across pages and screen sizes.

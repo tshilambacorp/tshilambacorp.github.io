@@ -23,7 +23,7 @@ function Contact() {
   return (
     <>
       <PageHero eyebrow="Contact" title="Let's build something together." intro="Reach out for general inquiries or to explore a partnership." />
-      <section className="page-shell grid items-stretch gap-8 py-20 md:grid-cols-[1fr_1.5fr] lg:gap-12">
+      <section className="page-shell section-space grid items-stretch gap-8 md:grid-cols-[1fr_1.5fr] lg:gap-12">
         <div className="flex flex-col gap-8 rounded-lg bg-secondary/60 p-8 md:h-full md:justify-between">
           <div className="space-y-8">
             <div>

@@ -66,13 +66,13 @@ function Page() {
         intro="A mother-daughter project rooted in the DRC, working for systemic change and the development of Congo."
       />
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-6 py-24 md:grid-cols-[1fr_2fr]">
+      <section className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
         <p className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">
           Background
         </p>
         <div className="space-y-6">
           {backgroundParagraphs.map((paragraph) => (
-            <p key={paragraph} className="text-lg leading-relaxed text-foreground/90">
+            <p key={paragraph} className="max-w-4xl text-lg leading-relaxed text-foreground/90">
               {paragraph}
             </p>
           ))}
@@ -80,17 +80,17 @@ function Page() {
       </section>
 
       <section className="bg-forest text-forest-foreground">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-24 md:grid-cols-[1fr_2fr]">
+        <div className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
           <p className="text-sm font-semibold uppercase tracking-widest text-gold">
             Mission
           </p>
-          <p className="font-display text-3xl leading-snug sm:text-4xl">
+          <p className="max-w-4xl font-display text-3xl leading-snug sm:text-4xl">
             {missionStatement}
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-24">
+      <section className="page-shell py-24">
         <h2 className="text-4xl font-bold text-primary">Team</h2>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {founders.map((person) => (
@@ -124,7 +124,7 @@ function Page() {
       </section>
 
       <section className="bg-secondary">
-        <div className="mx-auto max-w-6xl px-6 py-24">
+        <div className="page-shell py-24">
           <h2 className="text-4xl font-bold text-primary">Advisors</h2>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {advisors.map((advisor) => (

@@ -36,7 +36,7 @@ function Contact() {
           <p className="text-sm text-muted-foreground">Email: hello@example.com (placeholder)</p>
         </div>
         {sent ? (
-          <div className="rounded-lg bg-secondary p-8 text-primary">Thank you — we'll be in touch soon.</div>
+          <div className="flex items-center justify-center rounded-lg bg-secondary p-8 text-center text-primary">Thank you — we'll be in touch soon.</div>
         ) : (
           <form className="space-y-4 rounded-lg bg-card p-8 shadow-sm" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
             <label className="block text-sm font-medium">Inquiry type

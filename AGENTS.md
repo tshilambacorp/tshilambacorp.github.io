@@ -30,3 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Shared header/footer/page-hero live in src/components/site-chrome.tsx, rendered from __root.tsx — one place for site chrome.
+- Page copy and people data live in src/content/*.ts, not inline in route files, so text and profile links can be edited without touching markup.

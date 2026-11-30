@@ -23,17 +23,19 @@ function Contact() {
   return (
     <>
       <PageHero eyebrow="Contact" title="Let's build something together." intro="Reach out for general inquiries or to explore a partnership." />
-      <section className="mx-auto grid max-w-6xl gap-12 px-6 py-20 md:grid-cols-[1fr_1.5fr]">
-        <div className="space-y-6">
-          <div>
-            <h2 className="text-2xl font-semibold text-primary">General inquiries</h2>
-            <p className="mt-2 text-muted-foreground">Questions about our work, initiatives or services.</p>
+      <section className="mx-auto grid max-w-6xl items-stretch gap-8 px-6 py-20 md:grid-cols-[1fr_1.5fr] lg:gap-12">
+        <div className="flex flex-col gap-8 rounded-lg bg-secondary/60 p-8 md:h-full md:justify-between">
+          <div className="space-y-8">
+            <div>
+              <h2 className="text-2xl font-semibold text-primary">General inquiries</h2>
+              <p className="mt-2 text-muted-foreground">Questions about our work, initiatives or services.</p>
+            </div>
+            <div>
+              <h2 className="text-2xl font-semibold text-primary">Partnerships</h2>
+              <p className="mt-2 text-muted-foreground">Funders, operators and organizations interested in collaborating.</p>
+            </div>
           </div>
-          <div>
-            <h2 className="text-2xl font-semibold text-primary">Partnerships</h2>
-            <p className="mt-2 text-muted-foreground">Funders, operators and organizations interested in collaborating.</p>
-          </div>
-          <p className="text-sm text-muted-foreground">Email: hello@example.com (placeholder)</p>
+          <p className="border-t border-primary/15 pt-6 text-sm text-muted-foreground">Email: hello@example.com (placeholder)</p>
         </div>
         {sent ? (
           <div className="flex items-center justify-center rounded-lg bg-secondary p-8 text-center text-primary">Thank you — we'll be in touch soon.</div>

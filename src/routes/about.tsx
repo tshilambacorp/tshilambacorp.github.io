@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHero } from "../components/site-chrome";
+import type { ReactNode } from "react";
 import { Linkedin } from "lucide-react";
 import {
   advisors,
@@ -49,14 +50,26 @@ function ProfileLink({ url, label }: { url: string; label: string }) {
   );
 }
 
+function SectionLabel({ children }: { children: ReactNode }) {
+  return (
+    <div className="w-fit">
+      <p className="text-base font-semibold uppercase tracking-widest text-primary">
+        {children}
+      </p>
+      <span aria-hidden className="mt-3 block h-0.5 w-full bg-gold" />
+    </div>
+  );
+}
+
+
+
+
 function Page() {
   return (
     <>
       <PageHero eyebrow="About Us" title="Rooted in the DRC. Focused on impact." intro="Our background, mission and the team behind Tshilamba Corp." />
       <section className="mx-auto grid max-w-6xl gap-6 px-6 py-20 md:grid-cols-[1fr_2fr]">
-        <p className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">
-          Background
-        </p>
+        <SectionLabel>Background</SectionLabel>
         <div className="space-y-6">
           {backgroundParagraphs.map((paragraph) => (
             <p key={paragraph} className="text-lg leading-relaxed text-foreground/90">
@@ -70,16 +83,14 @@ function Page() {
 
       <section className="bg-secondary">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 py-24 md:grid-cols-[1fr_2fr]">
-          <p className="text-sm font-semibold uppercase tracking-widest text-primary">
-            Mission
-          </p>
+          <SectionLabel>Mission</SectionLabel>
           <p className="font-display text-3xl leading-snug sm:text-4xl">
             {missionStatement}
           </p>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-6 py-24">
-        <p className="text-sm font-semibold uppercase text-muted-forground tracking-widest">Team</p>
+        <SectionLabel>Team</SectionLabel>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {founders.map((person) => (
             <article
@@ -113,7 +124,7 @@ function Page() {
 
       <section className="bg-secondary">
         <div className="mx-auto max-w-6xl px-6 py-24">
-          <p className="text-sm font-semibold uppercase text-primary">Advisors</p>
+          <SectionLabel>Advisors</SectionLabel>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {advisors.map((advisor) => (
               <li

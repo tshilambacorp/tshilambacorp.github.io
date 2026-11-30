@@ -1,9 +1,9 @@
 import { Link } from "@tanstack/react-router";
 
 const nav = [
+  { to: "/about", label: "About" },
   { to: "/energy", label: "Energy" },
   { to: "/consulting", label: "Consulting" },
-  { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ] as const;
 

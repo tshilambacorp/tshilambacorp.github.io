@@ -33,9 +33,10 @@ export function SiteHeader() {
       <Button ref={menuButton} variant="ghost" size="icon" className="h-11 w-11 shrink-0 text-forest-foreground hover:bg-forest-foreground/10 hover:text-forest-foreground md:hidden" aria-label={menuOpen ? "Close menu" : "Open menu"} title={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen} aria-controls="site-navigation" onClick={() => setMenuOpen((open) => !open)}>
         {menuOpen ? <X aria-hidden /> : <Menu aria-hidden />}
       </Button>
-      <nav id="site-navigation" aria-lable="Main navigation" className={`${menuOpen ? "grid" : "hidden"} absolute inset-x-0 top-full gap-1 border-b border-forest-foreground/10 bg-forest px-6 py-3 text-center text-sm font-medium md:static md:flex md:gap-5 md:border-0 md:p-0`}>
+      <nav id="site-navigation" aria-label="Main navigation" 
+      className={`${menuOpen ? "grid" : "hidden"} absolute inset-x-0 top-full gap-1 border-b border border-t-0 border-border bg-card px-4 py-3 text-center text-sm font-medium text-forest shadow-xl shadow-forest/15 md:static md:flex md:gap-5 md:border-0 md:bg-transparent md:px-0 md:py-0 md:text-forest-foreground md:shadow-none`}>
           {nav.map((n) => (
-            <Link key={n.to} to={n.to} onClick={() => setMenuOpen(false)} className="flex min-h-11 items-center justify-center opacity-80 hover:opacity-100 md:min-h-0" activeProps={{ className: "text-gold opacity-100" }}>
+            <Link key={n.to} to={n.to} onClick={() => setMenuOpen(false)} className="flex min-h-11 items-center justify-center rounded-lg opacity-80 hover:bg-secondary hover:opacity-100 md:min-h-0 md:rounded-none md:bg-transparent md:px-0 md:hover:bg-transparent" activeProps={{ className: "bg-secondary font-semibold opacity-100 md:bg-transparent md:text-gold md:font-medium" }}>
               {n.label}
             </Link>
           ))}

@@ -68,11 +68,11 @@ function Page() {
   return (
     <>
       <PageHero eyebrow="About Us" title="Rooted in the DRC. Focused on impact." intro="Our background, mission and the team behind Tshilamba Corp." />
-      <section className="mx-auto grid max-w-6xl gap-6 px-6 py-20 md:grid-cols-[1fr_2fr]">
+      <section className="page-shell grid gap-6 py-20 md:grid-cols-[1fr_2fr]">
         <SectionLabel>Background</SectionLabel>
         <div className="space-y-6">
           {backgroundParagraphs.map((paragraph) => (
-            <p key={paragraph} className="text-lg leading-relaxed text-foreground/90">
+            <p key={paragraph} className="max-w-4xl text-lg leading-relaxed text-foreground/90">
               {paragraph}
             </p>
           ))}
@@ -82,14 +82,14 @@ function Page() {
       </section> 
 
       <section className="bg-secondary">
-        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-24 md:grid-cols-[1fr_2fr]">
+        <div className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
           <SectionLabel>Mission</SectionLabel>
           <p className="font-display text-3xl leading-snug sm:text-4xl">
             {missionStatement}
           </p>
         </div>
       </section>
-      <section className="mx-auto max-w-6xl px-6 py-24">
+      <section className="page-shell py-24">
         <SectionLabel>Team</SectionLabel>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
           {founders.map((person) => (
@@ -123,7 +123,7 @@ function Page() {
       </section>
 
       <section className="bg-secondary">
-        <div className="mx-auto max-w-6xl px-6 py-24">
+        <div className="page-shell py-24">
           <SectionLabel>Advisors</SectionLabel>
           <ul className="mt-10 grid gap-4 sm:grid-cols-2">
             {advisors.map((advisor) => (

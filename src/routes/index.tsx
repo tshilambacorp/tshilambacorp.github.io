@@ -25,27 +25,27 @@ function Index() {
   return (
     <>
       <section className="bg-forest text-forest-foreground">
-        <div className="mx-auto max-w-6xl px-6 py-28 sm:py-36">
+        <div className="page-shell py-28 sm:py-36">
           <h1 className="text-5xl font-bold leading-[1.05] sm:text-7xl">
             Exploring Opportunities.<br />
             Developing Solutions.<br />
             <span className="text-gold">Creating Impact.</span>
           </h1>
-          <p className="mt-8 max-w-2xl text-lg opacity-85">
+          <p className="mt-8 max-w-3xl text-lg opacity-85">
             We are an emerging company focused on developing innovative initiatives & providing advisory services that respond to opportunities & challenges across the DRC.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-10 px-6 py-24 md:grid-cols-[1fr_2fr]">
+      <section className="page-shell grid gap-10 py-24 md:grid-cols-[1fr_2fr]">
         <p className="text-sm font-semibold uppercase tracking-widest text-muted-foreground">Our Vision</p>
-        <p className="font-display text-3xl leading-snug text-primary sm:text-4xl">
+        <p className="max-w-4xl font-display text-3xl leading-snug text-primary sm:text-4xl">
           We are developing a community-based renewable energy model designed to bring sustainable power, local enterprise and economic opportunities to underserved communities in the DRC.
         </p>
       </section>
 
       <section className="bg-secondary">
-        <div className="mx-auto max-w-6xl px-6 py-24">
+        <div className="page-shell py-24">
           <h2 className="text-4xl font-bold text-primary">Our Areas of Work</h2>
           <div className="mt-12 grid gap-8 md:grid-cols-2">
             {areas.map((a) => (
@@ -64,7 +64,7 @@ function Index() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-6 py-24 text-center">
+      <section className="page-shell py-24 text-center">
         <h2 className="text-4xl font-bold text-primary">Interested in working with us?</h2>
         <p className="mx-auto mt-4 max-w-xl text-muted-foreground">Whether you're a partner, investor or community, we'd love to hear from you.</p>
         <Link to="/contact" className="mt-8 inline-block rounded-md bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90">

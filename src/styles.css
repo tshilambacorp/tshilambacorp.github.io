@@ -164,3 +164,14 @@
   }
   h1, h2, h3 { font-family: var(--font-display); }
 }
+
+/*
+ * Shared page container. Content scales with the viewport instead of a fixed
+ * 72rem cap, so wide screens don't leave big empty bands at the edges.
+ */
+@utility page-shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 108rem;
+  padding-inline: clamp(1.5rem, 4vw, 6rem);
+}

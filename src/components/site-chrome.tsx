@@ -10,7 +10,7 @@ const nav = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-forest-foreground/10 bg-forest text-forest-foreground">
-    <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+    <div className="page-shell flex flex-wrap items-center justify-between gap-3 py-3">
       <Link to="/" className="block">
         <img
           src="/tshilamba-wordmark-header.svg"
@@ -33,7 +33,7 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="bg-forest text-forest-foreground/80">
-        <div className="mx-auto grid max-w-6xl gap-4 px-6 py-8 text-sm sm:grid-cols-[1fr_auto_1fr] sm:items-end">        
+        <div className="page-shell grid gap-4 py-8 text-sm sm:grid-cols-[1fr_auto_1fr] sm:items-end">        
         <img
           src="/tshilamba-wordmark-footer.svg"
           alt="Tshilamba Corp"
@@ -52,7 +52,7 @@ export function SiteFooter() {
 export function PageHero({ eyebrow, title, intro }: { eyebrow: string; title: string; intro: string }) {
   return (
     <section className="bg-forest text-forest-foreground">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="page-shell py-20">
         <p className="text-sm font-semibold uppercase tracking-widest text-gold">{eyebrow}</p>
         <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight sm:text-6xl">{title}</h1>
         <p className="mt-6 max-w-2xl text-lg opacity-85">{intro}</p>

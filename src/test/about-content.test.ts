@@ -37,9 +37,19 @@ describe("About page content", () => {
     ]);
   });
 
-  it("gives every advisor a profile link", () => {
-    for (const advisor of advisors) {
-      expect(advisor.url).toMatch(/^https:\/\//);
-    }
+  it("links each co-founder to the LinkedIn profile Camille supplied", () => {
+    expect(founders.map((f) => f.url)).toEqual([
+      "https://www.linkedin.com/in/marie-claire-mutanda-mbayo-60450531",
+      "https://www.linkedin.com/in/cmbayo",
+    ]);
+  });
+
+  it("gives every advisor the profile link Camille supplied", () => {
+    expect(advisors.map((a) => a.url)).toEqual([
+      "https://www.linkedin.com/in/thanos-bourtsalas-954b6675",
+      "https://www.linkedin.com/in/maguelonne-chevallier-loubelo-232888113",
+      "https://www.linkedin.com/in/ben-leo-a02b2112",
+      "https://www.linkedin.com/in/queen-chinyere-quinn-1846441",
+    ]);
   });
 });

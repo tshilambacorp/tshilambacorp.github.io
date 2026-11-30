@@ -1,15 +1,14 @@
 /*
- * About page copy and people. Values are placeholders until Camille confirms
- * them: the co-founder bios are drafted from the roles she gave, the co-founder
- * profile links are still empty, and the advisor names/links come from public
- * profiles that need confirming.
+ * About page copy and people. The co-founder bios are drafted from the roles
+ * Camille gave and still need her wording; the advisor names/titles come from
+ * public profiles that need confirming. Profile links are the ones she supplied.
  */
 
 export type Founder = {
   name: string;
   role: string;
   bio: string;
-  /** Empty until the co-founder's own LinkedIn (or website) link is provided. */
+  /** LinkedIn or personal website. */
   url: string;
 };
 
@@ -32,13 +31,13 @@ export const founders: Founder[] = [
     name: "Marie-Claire Mutanda Mikobi",
     role: "Co-founder & CEO",
     bio: "Marie-Claire co-founded Tshilamba Corp and leads its direction — from the community-based energy model to the partnerships that make it possible.",
-    url: "",
+    url: "https://www.linkedin.com/in/marie-claire-mutanda-mbayo-60450531",
   },
   {
     name: "Camille-Louise Kouba Mbayo",
     role: "Co-founder & CTO",
     bio: "Camille-Louise co-founded Tshilamba Corp and leads its technology, turning the model into systems that can be built, run and maintained locally.",
-    url: "",
+    url: "https://www.linkedin.com/in/cmbayo",
   },
 ];
 
@@ -46,7 +45,7 @@ export const advisors: Advisor[] = [
   {
     name: "Thanos Bourtsalas",
     affiliation: "Professor, Columbia University",
-    url: "https://sps.columbia.edu/person/thanos-bourtsalas-phd",
+    url: "https://www.linkedin.com/in/thanos-bourtsalas-954b6675",
   },
   {
     name: "Maguelonne Chevallier Loubelo",

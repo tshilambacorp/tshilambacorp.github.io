@@ -175,3 +175,10 @@
   max-width: 108rem;
   padding-inline: clamp(1.5rem, 4vw, 6rem);
 }
+
+@utility section-space {
+  padding-block: 2.5rem;
+  @media (min-width: 640px) {
+    padding-block: 4rem;
+  }
+}

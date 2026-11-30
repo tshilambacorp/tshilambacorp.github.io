@@ -10,11 +10,15 @@ const nav = [
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-forest-foreground/10 bg-forest text-forest-foreground">
-      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 py-4">
-        <Link to="/" className="font-display text-xl font-bold tracking-tight">
-          Tshilamba <span className="text-gold">Corp</span>
-        </Link>
-        <nav className="flex flex-wrap gap-5 text-sm font-medium">
+    <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 py-3">
+      <Link to="/" className="block">
+        <img
+          src="/tshilamba-wordmark-header.svg"
+          alt="Tshilamba Corp"
+          className="block h-8 w-auto sm:h-10"
+        />
+      </Link>
+      <nav className="flex flex-wrap gap-5 text-sm font-medium sm:mt-2">
           {nav.map((n) => (
             <Link key={n.to} to={n.to} className="opacity-80 hover:opacity-100" activeProps={{ className: "text-gold opacity-100" }}>
               {n.label}
@@ -29,15 +33,22 @@ export function SiteHeader() {
 export function SiteFooter() {
   return (
     <footer className="bg-forest text-forest-foreground/80">
-      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-10 text-sm sm:flex-row sm:justify-between">
-        <p className="font-display text-base text-forest-foreground">Tshilamba Corp</p>
-        <p>Exploring opportunities across the Democratic Republic of Congo.</p>
-        <p>© {new Date().getFullYear()} Tshilamba Corp</p>
+        <div className="mx-auto grid max-w-6xl gap-4 px-6 py-8 text-sm sm:grid-cols-[1fr_auto_1fr] sm:items-end">        
+        <img
+          src="/tshilamba-wordmark-footer.svg"
+          alt="Tshilamba Corp"
+          className="h-10 w-auto"
+        />
+        <p className="sm:pb-0.5 sm:text-center">
+          Exploring opportunities across the Democratic Republic of Congo.
+        </p>
+        <p className="sm:pb-0.5 sm:text-right">
+          © {new Date().getFullYear()} Tshilamba Corp
+        </p>
       </div>
     </footer>
   );
 }
-
 export function PageHero({ eyebrow, title, intro }: { eyebrow: string; title: string; intro: string }) {
   return (
     <section className="bg-forest text-forest-foreground">
